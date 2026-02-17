@@ -1,0 +1,428 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', Arial, sans-serif;
+}
+
+body{
+    font-size: 16px;
+    line-height: 1.6;
+    color: white;
+    background-color: rgb(92, 73, 73);
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* ========== HEADER STYLES ========== */
+header{
+    background-color: black;
+    color: white;
+    padding: 30px 0;
+    border-bottom: 3px solid white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header #branding h1{
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;ss
+    color: white;
+}
+
+header .highlight {
+    color: gold;
+}
+
+header nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+header nav li {
+    display: inline;
+}
+
+header a{
+    color: #7ba3e2;
+    text-decoration: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+header a:hover{
+    color: gold;
+}
+
+header .current a {
+    color: gold;
+}
+
+/* ========== SHOWCASE SECTION ========== */
+#showcase {
+    background-color: rgb(92, 73, 73);
+    padding: 80px 0;
+    text-align: center;
+}
+
+#showcase h1 {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 30px;
+    line-height: 1.4;
+    font-weight: normal;
+}
+
+#showcase p {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 40px;
+    font-weight: normal;
+}
+
+/* ========== BUTTON STYLES ========== */
+.join-button {
+    background-color: gold;
+    color: black;
+    padding: 15px 50px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    display: inline-block;
+    text-decoration: none;
+}
+
+.join-button:hover {
+    background-color: #ffd700;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+}
+
+.join-button:active {
+    background-color: #cc9900;
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+button {
+    background-color: gold;
+    color: black;
+    padding: 12px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+    background-color: #ffd700;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+}
+
+button:active {
+    background-color: #cc9900;
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== MEET SECTION ========== */
+#meet {
+    background-color: rgb(92, 73, 73);
+    padding: 50px 0;
+    text-align: center;
+}
+
+#meet h2 {
+    font-size: 32px;
+    color: gold;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+/* ========== BOXES SECTION ========== */
+#boxes {
+    background-color: rgb(92, 73, 73);
+    padding: 60px 0;
+}
+
+#boxes .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.box {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(255, 215, 0, 0.3);
+}
+
+.box img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.box h3 {
+    font-size: 20px;
+    color: gold;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.box p {
+    font-size: 14px;
+    color: white;
+    line-height: 1.6;
+    font-weight: normal;
+}
+
+/* ========== JOIN PAGE STYLES ========== */
+#join-page {
+    background-color: rgb(92, 73, 73);
+    padding: 60px 0;
+    min-height: calc(100vh - 200px);
+}
+
+.join-container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 50px;
+    border-radius: 10px;
+    border: 3px solid gold;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.join-container h1 {
+    color: gold;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.join-container p {
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.join-page-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.join-page-form label {
+    color: gold;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.join-page-form input {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid gold;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: black;
+    transition: all 0.3s ease;
+}
+
+.join-page-form input:focus {
+    outline: none;
+    border-color: #ffd700;
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.6);
+    background-color: white;
+}
+
+.join-page-form input::placeholder {
+    color: #999;
+}
+
+.submit-btn {
+    background-color: gold;
+    color: black;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    margin-top: 15px;
+}
+
+.submit-btn:hover {
+    background-color: #ffd700;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+}
+
+.submit-btn:active {
+    background-color: #cc9900;
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== ABOUT PAGE CONTENT ========== */
+.about-content {
+    background-color: rgb(92, 73, 73);
+    padding: 60px 0;
+}
+
+.about-content .container {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    border-radius: 8px;
+    border-left: 5px solid gold;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    color: gold;
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+.about-content p {
+    font-size: 16px;
+    color: white;
+    line-height: 1.8;
+    font-weight: normal;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-top: 3px solid white;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* ========== NOTIFICATION STYLES ========== */
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 16px 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    z-index: 10000;
+    animation: slideIn 0.3s ease-out;
+    max-width: 400px;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(450px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.notification-success {
+    background-color: #4caf50;
+    color: white;
+    border-left: 4px solid #45a049;
+}
+
+.notification-info {
+    background-color: #2196f3;
+    color: white;
+    border-left: 4px solid #0b7dda;
+}
+
+.notification-warning {
+    background-color: #ff9800;
+    color: white;
+    border-left: 4px solid #e68900;
+}
+
+.notification-error {
+    background-color: #f44336;
+    color: white;
+    border-left: 4px solid #da190b;
+}
+
+.notification-message {
+    flex: 1;
+}
+
+.notification-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.notification-close:hover {
+    transform: scale(1.2);
+}
